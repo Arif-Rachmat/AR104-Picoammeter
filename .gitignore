@@ -1,0 +1,40 @@
+# Temporary, Autosave, and Backup files
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*~
+_autosave-*
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+fp-info-cache
+~*.lck
+
+*-backups/
+
+# Project Local Settings (Crucial to ignore!)
+*.kicad_prl
+
+# Netlist and Intermediary Files (Exported from Schematic)
+*.net
+*.xml
+
+# Autorouter / CAD intermediate files
+*.dsn
+*.ses
+
+# Footprint association files
+*.cmp
+
+# Log and Simulation files
+*.log
+*.raw
+
+# gerber/
+# gerbers/
+# bom/
+# pdf/
+# /build/
